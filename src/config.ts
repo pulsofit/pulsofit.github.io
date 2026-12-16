@@ -5,7 +5,7 @@ export const SITE = {
   nombre: 'PulsoFit',
   eslogan: 'Suplementos y gimnasio en casa, explicados sin rodeos',
   // Dominio final (cámbialo cuando tengas uno propio o uses Cloudflare/GitHub Pages)
-  url: 'https://champion-cat.github.io',
+  url: 'https://pulsofit.github.io',
   pais: 'Colombia',
   moneda: 'COP',
   idioma: 'es-CO',

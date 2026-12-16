@@ -14,7 +14,7 @@ Productos: `src/data/products.json` (precio de venta en `precioRef`, foto oficia
 Guías: archivos `.md` en `src/content/guias/`.
 
 ## Cómo se publica
-- Sitio en vivo: https://champion-cat.github.io
+- Sitio en vivo: https://pulsofit.github.io
 - El código vive en la rama `fuente`. Cada vez que se sube un cambio a `fuente`, GitHub Actions compila el sitio y lo publica en la rama `main`, que es la que muestra GitHub Pages.
 - No hay que hacer nada a mano: editar un producto en `src/data/products.json` y subirlo a `fuente` basta.
 
