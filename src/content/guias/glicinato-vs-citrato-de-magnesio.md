@@ -4,7 +4,7 @@ description: "Comparamos bisglicinato (glicinato) y citrato de magnesio: absorci
 fecha: "2026-12-15"
 categoria: vitaminas-minerales
 resumen: "El citrato de magnesio es económico, se absorbe bien y en dosis altas puede ser laxante. El glicinato (bisglicinato) suele tolerarse mejor en el estómago y por eso se volvió muy popular, aunque cuesta más. Para adultos, el límite de magnesio proveniente de suplementos es de 350 mg al día según los NIH de EE. UU."
-productos: ["daily-blend-multivitaminico-macroblends", "omega-3-macroblends-120-softgels"]
+productos: ["magnesio-bisglicinato-vitazen-120", "daily-blend-multivitaminico-macroblends", "omega-3-macroblends-120-softgels"]
 faq:
   - q: "¿Qué es el magnesio elemental?"
     a: "Es la cantidad real de magnesio dentro del compuesto. Una cápsula de 500 mg de glicinato no trae 500 mg de magnesio; trae bastante menos. La etiqueta debe decir el magnesio elemental."

@@ -131,7 +131,6 @@ Si un producto no tiene foto oficial clara en la web del fabricante, no se publi
 | Universal | GH max 180 caps | Aminoácidos | $139.900 |
 | Universal | Animal Primal 25s allflavors | Pre-entreno | $199.900 |
 | Universal | Animal fury 30s allflavors | Pre-entreno | $169.900 |
-| Vitazen | Magnesio Bisglicinato 120 caps | $69.900 | $69.900 |
 | Vitazen | Red Yeast Rice 120 caps | $74.900 | $74.900 |
 | Vitazen | Vitamina C 120 caps | $49.900 | $49.900 |
 | Vitazen | Teanina 120 caps | $59.900 | $59.900 |

@@ -62,6 +62,37 @@
   "imagen": "https://cdn.shopify.com/s/files/1/1214/7132/files/platinum-creatine-orange-splash_3e0fc160-cbb1-4ed5-b64b-c62d8617a600.jpg?v=1788897204"
  },
  {
+  "slug": "magnesio-bisglicinato-vitazen-120",
+  "nombre": "Magnesio bisglicinato Vitazen 120 cápsulas",
+  "marca": "Vitazen",
+  "categoria": "vitaminas-minerales",
+  "icono": "Pill",
+  "precioRef": 69900,
+  "presentacion": "120 cápsulas de 500 mg",
+  "resumen": "El magnesio más buscado del momento: bisglicinato en cápsulas, una forma que suele ser suave con el estómago.",
+  "descripcion": "Magnesio bisglicinato (magnesio unido al aminoácido glicina) de Vitazen, en frasco de 120 cápsulas de 500 mg. Es la forma de magnesio que más ha crecido en búsquedas en Colombia. Es un complemento y no reemplaza una alimentación variada. Comparamos glicinato y citrato en nuestra guía.",
+  "paraQuien": "Adultos que quieren un suplemento de magnesio en cápsulas.",
+  "comoElegir": [
+   "Mira cuánto magnesio elemental aporta la porción (no el peso total del compuesto)",
+   "No lo sumes a otro suplemento con magnesio sin consultar",
+   "Registro INVIMA visible en la etiqueta"
+  ],
+  "uso": "Sigue la porción de la etiqueta. Si tienes problemas renales, estás embarazada o tomas medicamentos, consulta antes a tu médico.",
+  "tendencia": 197,
+  "agregado": "2026-12-16",
+  "registroInvima": "Se verifica con el proveedor antes de despachar",
+  "faq": [
+   {
+    "q": "¿Glicinato o citrato?",
+    "a": "Depende de tu tolerancia y presupuesto. Lo explicamos en la guía Glicinato vs citrato de magnesio."
+   }
+  ],
+  "arte": "bottle",
+  "color": "#ea580c",
+  "etiqueta": "Magnesio",
+  "imagen": "/img/productos/magnesio-bisglicinato-vitazen-120.webp"
+ },
+ {
   "slug": "creatina-micronizada-animal-universal",
   "nombre": "Creatina micronizada Animal (Universal) 60 servicios",
   "marca": "Universal Nutrition",
