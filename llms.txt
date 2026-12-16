@@ -1,0 +1,76 @@
+# PulsoFit
+
+> PulsoFit es un sitio colombiano de información y venta de suplementos dietarios (creatina, proteína whey e isolate, colágeno, omega 3, aminoácidos, pre-entrenos, snacks proteicos y accesorios) de marcas como Cellucor, MuscleTech, Inner Armour, Insane Labz, BPI Sports, Macroblends, Vitanas y Smart Muscle. Envío a toda Colombia; los pedidos se hacen por WhatsApp. Las guías son informativas, citan fuentes oficiales y no reemplazan la consulta médica.
+
+## Guías
+- [¿Qué colágeno comprar en Colombia? Guía honesta para elegir (2026)](https://pulsofit.github.io/guias/que-colageno-comprar-colombia/): Para la mayoría de personas, el mejor colágeno es el hidrolizado (péptidos de colágeno) en polvo, sin sabor y con registro INVIMA. Los estudios suelen usar entre 2,5 y 10 g al día y muestran beneficios moderados, no milagrosos. Las combinaciones con magnesio o vitamina C son prácticas, pero revisa no duplicar magnesio.
+- [Proteína whey: concentrada vs aislada y cómo elegir en Colombia](https://pulsofit.github.io/guias/proteina-whey-como-elegir/): La whey concentrada es la opción económica; la aislada tiene más proteína por gramo y menos lactosa; el gainer suma muchas calorías para subir de peso. Para personas que entrenan, la ISSN sugiere entre 1,4 y 2,0 g de proteína por kilo de peso al día, idealmente en su mayoría desde la comida.
+- [Glicinato vs citrato de magnesio: diferencias y cuál elegir](https://pulsofit.github.io/guias/glicinato-vs-citrato-de-magnesio/): El citrato de magnesio es económico, se absorbe bien y en dosis altas puede ser laxante. El glicinato (bisglicinato) suele tolerarse mejor en el estómago y por eso se volvió muy popular, aunque cuesta más. Para adultos, el límite de magnesio proveniente de suplementos es de 350 mg al día según los NIH de EE. UU.
+- [Gimnasio en casa con menos de $250.000: qué comprar primero](https://pulsofit.github.io/guias/gimnasio-en-casa-con-poco-presupuesto/): Con menos de $250.000 puedes armar un gimnasio en casa funcional: primero un set de bandas elásticas y una colchoneta (alrededor de $85.000), luego un lazo y una barra de dominadas, y cuando puedas, un kit de mancuernas ajustables. La clave es aumentar la dificultad poco a poco.
+- [Creatina para principiantes: qué es, cómo tomarla y para quién sirve (2026)](https://pulsofit.github.io/guias/creatina-guia-para-principiantes/): La creatina monohidratada es el suplemento deportivo más estudiado. Los estudios suelen usar 3 a 5 g al día, con o sin una fase de carga previa. Sirve sobre todo en ejercicios cortos e intensos (pesas, sprints) y la usan tanto hombres como mujeres. En Colombia, elige una con registro INVIMA verificable.
+- [Cómo verificar el registro INVIMA de un suplemento (paso a paso)](https://pulsofit.github.io/guias/como-verificar-registro-invima-suplemento/): Busca el número de registro sanitario en la etiqueta, entra a la consulta pública de registros del INVIMA, búscalo por número o nombre y confirma que esté vigente y que el titular y el producto coincidan. Revisa también la sección de alertas sanitarias del INVIMA, porque hay productos fraudulentos que copian marcas reales.
+
+## Productos
+### Creatina
+- [Creatina monohidratada Inner Armour 300 g](https://pulsofit.github.io/productos/creatina-monohidratada-inner-armour-300g/): Creatina de Inner Armour: el suplemento deportivo con más estudios, para entrenamientos de fuerza y alta intensidad. Marca: Inner Armour. Precio: $104.900 COP.
+- [Platinum 100% Creatine MuscleTech 400 g](https://pulsofit.github.io/productos/platinum-creatina-muscletech-400g/): Creatina de MuscleTech: el suplemento deportivo con más estudios, para entrenamientos de fuerza y alta intensidad. Marca: MuscleTech. Precio: $199.900 COP.
+- [Creatina micronizada Animal (Universal) 60 servicios](https://pulsofit.github.io/productos/creatina-micronizada-animal-universal/): Creatina de Universal Nutrition: el suplemento deportivo con más estudios, para entrenamientos de fuerza y alta intensidad. Marca: Universal Nutrition. Precio: $139.900 COP.
+- [Creatina monohidratada Insane Labz 60 servicios](https://pulsofit.github.io/productos/creatina-insane-labz-60-servicios/): Creatina de Insane Labz: el suplemento deportivo con más estudios, para entrenamientos de fuerza y alta intensidad. Marca: Insane Labz. Precio: $109.900 COP.
+- [Creatine Drive Nutrex 300 g](https://pulsofit.github.io/productos/creatine-drive-nutrex-300g/): Creatina de Nutrex: el suplemento deportivo con más estudios, para entrenamientos de fuerza y alta intensidad. Marca: Nutrex. Precio: $109.900 COP.
+- [Best Creatine BPI Sports 50 servicios](https://pulsofit.github.io/productos/best-creatine-bpi-sports-50-servicios/): Creatina de BPI Sports: el suplemento deportivo con más estudios, para entrenamientos de fuerza y alta intensidad. Marca: BPI Sports. Precio: $134.900 COP.
+- [CR-PUR Creatina Creapure Macroblends 60 servicios](https://pulsofit.github.io/productos/cr-pur-creapure-macroblends-60-servicios/): Creatina de Macroblends: el suplemento deportivo con más estudios, para entrenamientos de fuerza y alta intensidad. Marca: Macroblends. Precio: $115.000 COP.
+- [CR2 Creatina Macroblends 60 servicios](https://pulsofit.github.io/productos/cr2-creatina-macroblends-60-servicios/): Creatina de Macroblends: el suplemento deportivo con más estudios, para entrenamientos de fuerza y alta intensidad. Marca: Macroblends. Precio: $99.000 COP.
+- [Atomic Creatina monohidrato Smart Muscle 30 servicios](https://pulsofit.github.io/productos/atomic-creatina-smart-muscle/): Creatina de Smart Muscle: el suplemento deportivo con más estudios, para entrenamientos de fuerza y alta intensidad. Marca: Smart Muscle. Precio: $90.000 COP.
+
+### Proteína
+- [Isolate Zero Inner Armour 2 lb](https://pulsofit.github.io/productos/isolate-zero-inner-armour-2lb/): Proteína de Inner Armour para completar la proteína del día de forma práctica. Marca: Inner Armour. Precio: $179.900 COP.
+- [Whey Blend Macroblends 2 lb](https://pulsofit.github.io/productos/whey-blend-macroblends-2lb/): Proteína de Macroblends para completar la proteína del día de forma práctica. Marca: Macroblends. Precio: $165.900 COP.
+- [Proton Whey Smart Muscle 2 lb](https://pulsofit.github.io/productos/proton-whey-smart-muscle-2lb/): Proteína de Smart Muscle para completar la proteína del día de forma práctica. Marca: Smart Muscle. Precio: $160.000 COP.
+- [Whey Protein Matrix Inner Armour 5 lb](https://pulsofit.github.io/productos/whey-protein-matrix-inner-armour-5lb/): Proteína de Inner Armour para completar la proteína del día de forma práctica. Marca: Inner Armour. Precio: $269.900 COP.
+- [100% Whey Elite Vitanas 2 lb](https://pulsofit.github.io/productos/whey-elite-vitanas-2lb/): Proteína de Vitanas para completar la proteína del día de forma práctica. Marca: Vitanas. Precio: $179.000 COP.
+- [Isolate Gourmet Vitanas 2 lb](https://pulsofit.github.io/productos/isolate-gourmet-vitanas-2lb/): Proteína de Vitanas para completar la proteína del día de forma práctica. Marca: Vitanas. Precio: $235.000 COP.
+- [Whey Blend Macroblends 4 lb](https://pulsofit.github.io/productos/whey-blend-macroblends-4lb/): Proteína de Macroblends para completar la proteína del día de forma práctica. Marca: Macroblends. Precio: $284.900 COP.
+- [ISO Blend Macroblends 2 lb](https://pulsofit.github.io/productos/iso-blend-macroblends-2lb/): Proteína de Macroblends para completar la proteína del día de forma práctica. Marca: Macroblends. Precio: $218.900 COP.
+- [Whey HD BPI Sports 5 lb](https://pulsofit.github.io/productos/whey-hd-bpi-sports-5lb/): Proteína de BPI Sports para completar la proteína del día de forma práctica. Marca: BPI Sports. Precio: $299.900 COP.
+- [XL Food Blend (gainer) Macroblends 3 lb](https://pulsofit.github.io/productos/xl-food-blend-gainer-macroblends-3lb/): Proteína de Macroblends para completar la proteína del día de forma práctica. Marca: Macroblends. Precio: $99.900 COP.
+- [Proton+ Gainer Smart Muscle 3 lb](https://pulsofit.github.io/productos/proton-plus-gainer-smart-muscle-3lb/): Proteína de Smart Muscle para completar la proteína del día de forma práctica. Marca: Smart Muscle. Precio: $85.000 COP.
+
+### Colágeno
+- [Collagen Peptides Finaflex 23 servicios](https://pulsofit.github.io/productos/collagen-peptides-finaflex/): Péptidos de colágeno sin sabor de Finaflex, fáciles de mezclar en café, jugo o batidos. Marca: Finaflex. Precio: $129.900 COP.
+
+### Vitaminas y bienestar
+- [Magnesio bisglicinato Vitazen 120 cápsulas](https://pulsofit.github.io/productos/magnesio-bisglicinato-vitazen-120/): El magnesio más buscado del momento: bisglicinato en cápsulas, una forma que suele ser suave con el estómago. Marca: Vitazen. Precio: $69.900 COP.
+- [Omega 3 Macroblends 120 cápsulas blandas](https://pulsofit.github.io/productos/omega-3-macroblends-120-softgels/): Omega 3 120 cápsulas blandas de Macroblends para complementar tu alimentación. Marca: Macroblends. Precio: $75.000 COP.
+- [Pure Fish Oil Finaflex 100 cápsulas blandas](https://pulsofit.github.io/productos/fish-oil-finaflex-100-softgels/): Pure Fish Oil 100 cápsulas blandas de Finaflex para complementar tu alimentación. Marca: Finaflex. Precio: $74.900 COP.
+- [Daily Blend multivitamínico Macroblends 45 servicios](https://pulsofit.github.io/productos/daily-blend-multivitaminico-macroblends/): Daily Blend multivitamínico 45 servicios de Macroblends para complementar tu alimentación. Marca: Macroblends. Precio: $90.000 COP.
+- [Greens Mix Macroblends 60 servicios](https://pulsofit.github.io/productos/greens-mix-macroblends-60-servicios/): Greens Mix 60 servicios de Macroblends para complementar tu alimentación. Marca: Macroblends. Precio: $99.000 COP.
+- [Probio-75 5% Nutrition 60 cápsulas](https://pulsofit.github.io/productos/probio-75-5-nutrition/): Probio-75 60 cápsulas de 5% Nutrition para complementar tu alimentación. Marca: 5% Nutrition. Precio: $129.900 COP.
+
+### Aminoácidos
+- [XTEND Original BCAA 30 servicios](https://pulsofit.github.io/productos/xtend-bcaa-30-servicios/): XTEND Original BCAA 30 servicios de Xtend para tomar durante o después del entrenamiento. Marca: Xtend. Precio: $114.900 COP.
+- [XTEND EAA 40 servicios](https://pulsofit.github.io/productos/xtend-eaa-40-servicios/): XTEND EAA 40 servicios de Xtend para tomar durante o después del entrenamiento. Marca: Xtend. Precio: $109.900 COP.
+- [EAAs Mix Macroblends 30 servicios](https://pulsofit.github.io/productos/eaas-mix-macroblends-30-servicios/): EAAs Mix 30 servicios de Macroblends para tomar durante o después del entrenamiento. Marca: Macroblends. Precio: $117.900 COP.
+- [Alpha BCAA Smart Muscle 30 servicios](https://pulsofit.github.io/productos/alpha-bcaa-smart-muscle-30-servicios/): Alpha BCAA 30 servicios de Smart Muscle para tomar durante o después del entrenamiento. Marca: Smart Muscle. Precio: $120.000 COP.
+- [L-Glutamina Inner Armour 60 servicios](https://pulsofit.github.io/productos/glutamina-inner-armour-60-servicios/): L-Glutamina 60 servicios de Inner Armour para tomar durante o después del entrenamiento. Marca: Inner Armour. Precio: $99.900 COP.
+
+### Pre-entreno
+- [C4 Original Cellucor 30 servicios](https://pulsofit.github.io/productos/c4-original-cellucor-30-servicios/): Pre-entreno de Cellucor con cafeína para tomar antes de entrenar. Marca: Cellucor. Precio: $139.900 COP.
+- [RM Pre-entreno Macroblends 30 servicios](https://pulsofit.github.io/productos/rm-pre-entreno-macroblends-30-servicios/): Pre-entreno de Macroblends con cafeína para tomar antes de entrenar. Marca: Macroblends. Precio: $134.900 COP.
+- [Electron Pre-entreno Smart Muscle 25 servicios](https://pulsofit.github.io/productos/electron-pre-entreno-smart-muscle/): Pre-entreno de Smart Muscle con cafeína para tomar antes de entrenar. Marca: Smart Muscle. Precio: $125.000 COP.
+- [Muscle Rush Pre-entreno Inner Armour 30 servicios](https://pulsofit.github.io/productos/muscle-rush-inner-armour-30-servicios/): Pre-entreno de Inner Armour con cafeína para tomar antes de entrenar. Marca: Inner Armour. Precio: $109.900 COP.
+
+### Snacks proteicos
+- [FITCRUNCH Snack Size caja x9](https://pulsofit.github.io/productos/fitcrunch-snack-size-caja-9/): Barras de proteína FITCRUNCH para llevar en el bolso o la maleta. Marca: FITCRUNCH. Precio: $144.900 COP.
+- [Choco Blend chocolate proteico Macroblends caja x12](https://pulsofit.github.io/productos/choco-blend-macroblends-caja-12/): Barras de proteína Macroblends para llevar en el bolso o la maleta. Marca: Macroblends. Precio: $224.900 COP.
+- [Bites proteicos Macroblends](https://pulsofit.github.io/productos/bites-proteicos-macroblends/): Barras de proteína Macroblends para llevar en el bolso o la maleta. Marca: Macroblends. Precio: $22.000 COP.
+- [Nuggets proteicos Macroblends](https://pulsofit.github.io/productos/nuggets-proteicos-macroblends/): Barras de proteína Macroblends para llevar en el bolso o la maleta. Marca: Macroblends. Precio: $22.000 COP.
+
+### Accesorios
+- [Shaker GHOST 600 ml](https://pulsofit.github.io/productos/shaker-ghost-600-ml/): Shaker 600 ml: el complemento de tus batidos y tu hidratación. Marca: GHOST. Precio: $55.000 COP.
+- [Botella de agua Macroblends 1,2 L](https://pulsofit.github.io/productos/botella-macroblends-1-2-litros/): Botella de agua 1,2 L: el complemento de tus batidos y tu hidratación. Marca: Macroblends. Precio: $20.000 COP.
+- [Embudo dosificador Macroblends](https://pulsofit.github.io/productos/embudo-dosificador-macroblends/): Embudo dosificador: el complemento de tus batidos y tu hidratación. Marca: Macroblends. Precio: $10.000 COP.
+
+## Información útil
+- [Envíos y formas de pago](https://pulsofit.github.io/envios-y-pagos/)
+- [Cómo verificar el registro INVIMA de un suplemento](https://pulsofit.github.io/guias/como-verificar-registro-invima-suplemento/)
+- [Aviso legal y de salud](https://pulsofit.github.io/aviso-legal/)
